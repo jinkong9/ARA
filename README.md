@@ -49,17 +49,23 @@ ARA는 작가가 제작 과정을 숏폼으로 공유하고, 컬렉터가 마음
 
 ![입찰 화면](assets/bid.png)
 
+### 📋 내 입찰과 관심 경매
+
+입찰 내역과 경매 상태를 확인합니다.
+
+![입찰 내역 흐름](assets/my-bids.gif)
+
 ### 💳 결제와 배송
 
 낙찰 후 결제하고 작품 검수와 배송 단계를 확인합니다.
 
-![결제 화면](assets/checkout.png)
+<table><tr><th>결제 화면</th><th>결제 흐름</th></tr><tr><td><img src="assets/checkout.png" width="396" /></td><td><img src="assets/checkout.gif" width="396" /></td></tr></table>
 
 ### 📜 디지털 보증서
 
 보증서와 소유 이력을 확인하고 소장 작품을 다시 출품할 수 있습니다.
 
-![디지털 보증서](assets/certificate.png)
+<table><tr><th>디지털 보증서</th><th>보증서 조회</th></tr><tr><td><img src="assets/certificate.png" width="396" /></td><td><img src="assets/certificate.gif" width="396" /></td></tr></table>
 
 ## 🛠️ 담당한 영역
 
